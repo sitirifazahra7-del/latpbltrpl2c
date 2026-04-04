@@ -17,7 +17,7 @@ jobs:
       - name: Install HTMLHint
         run: npm install -g htmlhint
 
-      - name : menampilkan nama
+      - name: menampilkan nama
         run: echo " Hello Siti Rifa Zahra"
 
       - name: Periksa HTML
